@@ -1,0 +1,71 @@
+string and characters
+
+numbers
+a-z A-Z !@#$%
+white space
+" "
+
+single quote - 'python'
+double quote - "python"
+--------------------------------
+
+triple quote -
+'''
+this is 
+a multiline
+
+'''
+--------------------------------
+
+"""
+this is also
+a multiline
+
+"""
+--------------------------------
+
+1 - immutable
+2 - indexed
+3 - iterable
+
+--------------------------------
+
+indexing numbers
+
+positive indexing { left --> right}  #Positive indexing numbers:-----> 0,1,2,3,4,......
+a = "python"
+
+p - 0
+y - 1
+t - 2
+h - 3
+o - 4
+n - 5
+
+negative indexing { right --> left}  #Negative indexing numbers:-----> -1, -2, -3, -4 .............
+a = "python"
+
+p - -6
+y - -5
+t - -4
+h - -3
+o - -2
+n - -1
+
+------------------------------------------------------------
+
+iterable--
+
+language = "python"
+for i in language:
+    print(i)
+
+output:--- 
+p
+y
+t
+h
+o
+n
+
+------------------------------------------------

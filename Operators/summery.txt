@@ -1,0 +1,6 @@
+Arithmetic - math calculation
+Comparison - compare values
+Logical - combine
+Assignment - assign values
+Identity - object memory location
+Membership - value exist in  sequence

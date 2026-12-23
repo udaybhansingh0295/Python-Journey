@@ -1,0 +1,21 @@
+multiple times repeat
+
+1 - while loop
+2 - for loop
+
+----------------------------------
+
+while loop
+jab tak condion True hai tab tak ye loop chalege
+
+while condion:
+    #code execute
+
+
+----------------------------------
+
+for loop
+sequence pe ye loop chalta hai:- list, tuple, dictionaries, string
+
+for variable in sequence:
+    #code execute
